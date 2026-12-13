@@ -12,22 +12,13 @@ The project has three parts:
 
 Probably the best way to understand this software is to watch the following videos:
 
-
-https://github.com/user-attachments/assets/1d552764-b90b-4980-bcbb-7c9cb0955367
-
-
-
-https://github.com/user-attachments/assets/3c8a7118-c006-4dab-949c-65e1e47c4a97
-
-
+https://github.com/user-attachments/assets/fbf68c37-51c4-43bc-8b19-c1fcd159d352
 
 https://github.com/user-attachments/assets/6b172777-8c65-49ba-9cbd-0a6a6aab6314
 
+https://github.com/user-attachments/assets/3c8a7118-c006-4dab-949c-65e1e47c4a97
 
-
-https://github.com/user-attachments/assets/fbf68c37-51c4-43bc-8b19-c1fcd159d352
-
-
+https://github.com/user-attachments/assets/1d552764-b90b-4980-bcbb-7c9cb0955367
 
 ## Workflow
 
