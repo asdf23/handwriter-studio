@@ -10,7 +10,23 @@ The project has three parts:
 | [Character Modder](character-modder/README.md) | A browser editor for importing alphabets, adjusting spacing and baselines, reviewing averaged handwriting, and exporting fonts and plotting data. |
 | [Inkscape extensions](inkscape-extensions/README.md) | Tools for converting text into directed handwriting strokes, drawing QR codes, and controlling a serial pen plotter. |
 
-Probably the best way to understand this software is to watch the following video:
+Probably the best way to understand this software is to watch the following videos:
+
+
+https://github.com/user-attachments/assets/1d552764-b90b-4980-bcbb-7c9cb0955367
+
+
+
+https://github.com/user-attachments/assets/3c8a7118-c006-4dab-949c-65e1e47c4a97
+
+
+
+https://github.com/user-attachments/assets/6b172777-8c65-49ba-9cbd-0a6a6aab6314
+
+
+
+https://github.com/user-attachments/assets/fbf68c37-51c4-43bc-8b19-c1fcd159d352
+
 
 
 ## Workflow
