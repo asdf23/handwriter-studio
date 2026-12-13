@@ -1,0 +1,18 @@
+{
+  "name": "handwriter-inkscape-extensions",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node tests/run.mjs"
+  },
+  "dependencies": {
+    "clipper-lib": "6.4.2",
+    "jsqr": "1.4.0",
+    "qrcode-generator": "2.0.4"
+  },
+  "devDependencies": {
+    "@types/clipper-lib": "6.4.0"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Writeable Font",
+    "slug": "handwriter-capture",
+    "version": "0.1.14",
+    "icon": "./assets/app-icon.png",
+    "platforms": ["android", "web"],
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "plugins": ["./plugins/with-boox-maven"],
+    "android": {
+      "package": "com.handwriter.capture",
+      "versionCode": 15,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/app-icon-foreground.png",
+        "backgroundColor": "#ffffff"
+      },
+      "blockedPermissions": [
+        "android.permission.BLUETOOTH",
+        "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+        "android.permission.CHANGE_WIFI_STATE",
+        "android.permission.DUMP",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    }
+  }
+}

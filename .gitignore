@@ -1,0 +1,71 @@
+# Dependencies, build output, and test reports
+node_modules/
+dist/
+build/
+coverage/
+.test-build/
+test-results/
+playwright-report/
+blob-report/
+*.tsbuildinfo
+*.log
+
+# Expo-generated native projects and local native build state
+.expo/
+/app/android/
+/app/ios/
+.gradle/
+.cxx/
+local.properties
+*.apk
+*.aab
+*.ipa
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local configuration and signing credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+*.keystore
+*.jks
+*.key
+*.pem
+
+# Operating system and editor state
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Development plans and scratch notes; retain the required icon source
+PLAN.md
+/notes/*
+!/notes/icon.svg
+
+# Video recordings (including uppercase extensions)
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[wW][eE][bB][mM]
+*.[mM][kK][vV]
+*.[aA][vV][iI]
+*.[mM]4[vV]
+*.[mM][pP][eE][gG]
+*.[mM][pP][gG]
+*.[wW][mM][vV]
+*.[fF][lL][vV]
+*.3[gG][pP]
+*.[oO][gG][vV]
+*.[mM][tT][sS]
+*.[mM]2[tT][sS]

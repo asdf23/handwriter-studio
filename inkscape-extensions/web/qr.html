@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hand-drawn QR Code · Handwriter</title><link rel="stylesheet" href="/dialog.css"><link rel="stylesheet" href="/qr.css"></head>
+<body><header><div><span class="eyebrow">HANDWRITER / INKSCAPE</span><h1>Hand-drawn QR Code</h1><p>Fill each black area with long back-and-forth pen strokes. Everything is generated locally.</p></div><button id="cancel" class="quiet">Cancel</button></header>
+<main><p id="status" role="status" aria-live="polite">Opening the document…</p><div class="qr-layout"><section class="card qr-settings" aria-label="QR code settings">
+<label>URL<input id="qr-url" type="url" placeholder="https://example.com" autocomplete="off" spellcheck="false"></label>
+<div class="toolbar"><label>Size (mm)<input id="qr-size" type="number" min="10" max="500" step="1" value="50"></label><label>Pen width (mm)<input id="qr-pen" type="number" min="0.05" max="5" step="0.05" value="0.3"></label></div>
+<p class="hint">Size includes the blank border. Use the width of the mark your pen actually draws.</p>
+<label class="qr-slider">Density <output id="qr-density-value">85%</output><input id="qr-density" type="range" min="20" max="160" step="5" value="85"></label>
+<p class="hint">More density draws more passes. Wider pens automatically need fewer lines.</p>
+<label class="qr-slider">Irregularity <output id="qr-irregularity-value">35%</output><input id="qr-irregularity" type="range" min="0" max="100" step="5" value="35"></label>
+<label class="check"><input id="qr-preferVertical" type="checkbox">Prefer vertical lines</label>
+<div class="toolbar"><label>Variation seed<input id="qr-seed" type="number" min="0" max="4294967295" step="1" value="72417"></label><button id="qr-redraw" class="quiet">New squiggle</button></div>
+<label>Destination page<select id="qr-page"></select></label>
+<div class="toolbar qr-actions"><button id="qr-preview" class="quiet" disabled>Generate preview</button><button id="qr-insert" class="primary" disabled>Add paths to document</button></div>
+<p class="hint">Only stroked paths are added. Leave the blank border on light, unmarked paper.</p>
+</section><section class="card qr-preview-card" aria-label="QR code preview"><div id="qr-preview-image"><p>Enter a URL and generate a preview.</p></div><p id="qr-scan" role="status"></p><p id="qr-statistics" class="hint"></p><p class="hint">Scan feedback is advisory. For a second layer, duplicate the QR in Inkscape and change the seed on the copy. You can also fill gaps by hand.</p></section></div></main>
+<footer><span id="document-name">Current Inkscape document</span><div><button id="download" disabled>Download SVG</button> <button id="save" class="primary" disabled>Save to Inkscape &amp; close</button></div></footer>
+<iframe id="renderer" title="Document geometry" sandbox="allow-same-origin" aria-hidden="true"></iframe><script src="/qr.js"></script></body></html>

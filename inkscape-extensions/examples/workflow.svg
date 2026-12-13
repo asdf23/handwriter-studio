@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:xlink="http://www.w3.org/1999/xlink" width="210mm" height="148mm" viewBox="0 0 210 148">
+ <defs><linearGradient id="wash"><stop stop-color="#edf3ef"/><stop offset="1" stop-color="#fff"/></linearGradient><path id="mark" d="M0 0L2 0L2 2Z"/></defs>
+ <rect id="paper" width="210" height="148" fill="url(#wash)"/>
+ <g id="baselines" transform="translate(10 20) scale(1.2)">
+  <path id="path-a" d="M0 0H145" fill="none" stroke="#b9c7c1" stroke-width="0.2"/>
+  <path id="path-b" d="M0 15C40 -2 100 32 145 15" fill="none" stroke="#b9c7c1" stroke-width="0.2"/>
+ </g>
+ <g id="writing" transform="translate(12 65) rotate(-4) scale(1.1)" font-family="Handwriter Extension Fixture" fill="#172a34">
+  <text id="straight" x="0" y="0" font-size="8" xml:space="preserve">+ oあ𠮷</text>
+  <text id="lines" font-size="5"><tspan x="0" y="15">o +</tspan><tspan x="0" y="23" font-size="7">あ.</tspan></text>
+ </g>
+ <path id="curve" d="M15 120Q100 80 190 120" fill="none" stroke="#b9c7c1" stroke-width="0.2"/>
+ <text id="curved" font-family="Handwriter Extension Fixture" font-size="8" text-anchor="middle"><textPath xlink:href="#curve" startOffset="50%">+oあ</textPath></text>
+ <text id="unchecked" x="130" y="65" font-family="sans-serif" font-size="4">Keep this editable</text>
+ <use id="reference-use" xlink:href="#mark" x="200" y="140"/>
+</svg>

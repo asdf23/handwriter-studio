@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:hw="https://handwriter.app/ns/1" width="210mm" height="148mm" viewBox="0 0 210 148">
+ <title>Handwriter physical registration sample — 210 × 148 mm</title>
+ <desc>Plot the Registration layer at 100 percent. The long horizontal segment is exactly 100 mm, the vertical segment 50 mm, and the square 20 mm. Labels are reference material.</desc>
+ <g id="registration" inkscape:groupmode="layer" inkscape:label="Plot these paths" hw:role="calibration-strokes" fill="none" stroke="#172a34" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round">
+  <path id="corner-1" hw:order="0" d="M7 10H13M10 7V13"/>
+  <path id="corner-2" hw:order="1" d="M197 10H203M200 7V13"/>
+  <path id="corner-3" hw:order="2" d="M7 138H13M10 135V141"/>
+  <path id="corner-4" hw:order="3" d="M197 138H203M200 135V141"/>
+  <path id="horizontal-100mm" hw:order="4" d="M30 35H130"/>
+  <path id="horizontal-ticks" hw:order="5" d="M30 33V37M80 33V37M130 33V37"/>
+  <path id="vertical-50mm" hw:order="6" d="M170 35V85M168 35H172M168 85H172"/>
+  <path id="square-20mm" hw:order="7" d="M30 65H50V85H30Z"/>
+  <path id="directed-cubic" hw:order="8" d="M70 85C80 65 100 65 110 85S140 105 150 85"/>
+  <path id="repeat-loop" hw:order="9" d="M35 110C35 100 50 100 50 110S35 120 35 110"/>
+  <path id="repeat-plus-horizontal" hw:order="10" d="M65 110H80"/>
+  <path id="repeat-plus-vertical" hw:order="11" d="M72.5 102.5V117.5"/>
+ </g>
+ <g id="labels" inkscape:groupmode="layer" inkscape:label="Reference labels — hide before plotting" hw:role="reference-material" font-family="sans-serif" font-size="3" fill="#65747a">
+  <text x="30" y="25" font-size="5" fill="#172a34">Handwriter · registration sample</text>
+  <text x="30" y="43">100 mm — measure between the end ticks</text><text x="176" y="62">50 mm</text><text x="30" y="93">20 × 20 mm</text>
+  <text x="30" y="130">210 × 148 mm page · output at 100% · no fit-to-page scaling</text>
+ </g>
+</svg>

@@ -1,0 +1,5 @@
+{
+  "extends": "../character-modder/tsconfig.json",
+  "compilerOptions": { "types": [] },
+  "include": ["src"]
+}

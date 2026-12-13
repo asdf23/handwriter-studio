@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Serial Plotter…</name><id>app.handwriter.serial-plotter</id>
+  <effect implements-custom-gui="true" show-stderr="true"><object-type>all</object-type><effects-menu><submenu name="Handwriter"/></effects-menu></effect>
+  <script><command location="inx" interpreter="python">handwriter_plotter.py</command></script>
+</inkscape-extension>
